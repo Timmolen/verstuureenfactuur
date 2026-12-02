@@ -19,7 +19,11 @@ body{background:#fff}
 .checks li{display:flex;gap:10px;align-items:center;font-weight:500}
 .checks svg{flex:none;width:22px;height:22px}
 
-.app{background:var(--lb-diep);border-radius:16px;padding:16px;display:grid;grid-template-columns:190px 1fr;gap:14px;box-shadow:0 1px 2px rgba(20,30,50,.06),0 24px 60px rgba(20,30,50,.16)}
+.app{color:inherit;text-decoration:none;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;background:var(--lb-diep);border-radius:16px;padding:16px;display:grid;grid-template-columns:190px 1fr;gap:14px;box-shadow:0 1px 2px rgba(20,30,50,.06),0 24px 60px rgba(20,30,50,.16)}
+.app:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(20,30,50,.06),0 32px 70px rgba(20,30,50,.22)}
+.app:hover .form .go{filter:brightness(1.12)}
+.app:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.app{transition:none}.app:hover{transform:none}}
 .app .form{background:#fff;border-radius:11px;padding:14px;font-size:11.5px;color:var(--muted);border:1px solid #d9dde2}
 .app .form b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:10px}
 .app .form label{display:block;margin:8px 0 3px}
@@ -211,7 +215,7 @@ section.block .intro{font-size:18px;color:#2f343a;max-width:56ch;margin:0 0 48px
           <li><svg><use href="#check"/></svg>Onthoudt je klanten, lokaal op jouw pc</li>
         </ul>
       </div>
-      <div class="app" role="img" aria-label="Voorbeeld van de tool: links het invulpaneel, rechts de factuur">
+      <a class="app" href="/maken" aria-label="Maak je factuur. Voorbeeld van de tool: links het invulpaneel, rechts de factuur">
         <div class="form">
           <b>Nieuwe factuur</b>
           <label>Klant</label><div class="mf">Studio Noord</div>
@@ -230,7 +234,7 @@ section.block .intro{font-size:18px;color:#2f343a;max-width:56ch;margin:0 0 48px
           <div class="pay">Graag <b>€ 574,75</b> overmaken vóór 25 november 2026.</div>
           <div class="qr"><img src="assets/demo-qr.svg" alt=""><span><b>Betalen met QR code</b>Scan met je bankapp</span></div>
         </div>
-      </div>
+      </a>
     </div>
   </section>
 
